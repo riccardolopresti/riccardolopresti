@@ -10,7 +10,7 @@
 <h1 align="center">Hi, I'm Riccardo Lo Presti 👋</h1>
 
 <h3 align="center">
-Software engineer & Full‑stack developer.
+Software engineer & Full‑stack developer 🚀
 <br/>
 Laravel • Node.js • JavaScript • Vue.js • MySQL • REST APIs • AI-assisted Development
 </h3>
@@ -97,7 +97,7 @@ I value **clean architecture, scalability and maintainability**, following moder
 ### 🌍 Links
 
 - 🌐 **Portfolio:** https://riccardolopresti.com  
-- 💼 **LinkedIn:** [https://www.linkedin.com/in/riccardo-lo-presti-/ ](https://www.linkedin.com/in/riccardolopresti-dev) 
+- 💼 **LinkedIn:** https://www.linkedin.com/in/riccardolopresti-dev 
 - 💻 **GitHub:** Explore my repositories below 👇  
 
 ---
